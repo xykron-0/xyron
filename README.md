@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # XYKRON
@@ -79,8 +78,7 @@ More projects will be documented as development progresses.
 ## Connect
 
 - GitHub: https://github.com/xykron
-- Telegram: https://t.me/YOUR_USERNAME
-- Email: YOUR_EMAIL
+- Email: xykron.dev@gmail.com
 
 ---
 
